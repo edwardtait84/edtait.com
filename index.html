@@ -459,8 +459,6 @@ x				font-size: 1.45rem;
 				margin: 0 auto 2rem auto;
 			}
 			}
-
-            /* Integrated NoteWelder catalogue, styled to match the personal website */
             .catalogue-section {
                 max-width: 950px;
             }
@@ -569,7 +567,6 @@ x				font-size: 1.45rem;
                     transition: none;
                 }
             }
-
 		</style>
 	</head>
 	<body>
@@ -583,8 +580,7 @@ x				font-size: 1.45rem;
 			<nav id="navMenu">
 				<a href="#biography">Biography</a>
 				<a href="#videos">Videos</a>
-				<a href="#works">Works</a>
-				<a href="#publications">Publications</a>
+				<a href="#catalogue">Catalogue</a>
 				<a href="#events">Events</a>
 				<a href="#contact">Contact</a>
 				<a href="#blog">Blog</a>
@@ -623,9 +619,6 @@ x				font-size: 1.45rem;
 		</section>
 		<section id="videos" class="videos">
 			<h2>Videos</h2>
-			<!---
-			<p><a href="https://edtait.com/notewelder.html" target="_blank">Click to view full catalogue ></a></p>
-			--->
 			<br><br>
 			<div class="video-grid">
 				<article class="video-card">
@@ -654,18 +647,22 @@ x				font-size: 1.45rem;
 				</article>
 			</div>
 		</section>
-		<section id="works" class="catalogue-section">
-	    	<h2 class="section-title">Catalogue of Works</h2>
-				<p class="bio-paragraph">Selected recordings are publicly available.</p>
-                <div class="catalogue-search">
-                    <label for="catalogue-search-input">Search pieces by title</label>
-                    <input type="search" id="catalogue-search-input"
-                        placeholder="Type a piece title..."
-                        autocomplete="off" aria-describedby="catalogue-search-status">
-                    <p class="catalogue-search-status" id="catalogue-search-status" aria-live="polite"></p>
-                </div>
-				<p class="bio-paragraph">Selected scores are available through the links below. For other works, please contact me directly.</p>
-	            <ul class="catalogue-list">
+		<section id="catalogue" class="catalogue-section">
+			<h2 class="section-title">Catalogue</h2>
+				<p class="bio-paragraph">Selected scores, publications and recordings are available through the catalogue below. For others works, please contact me directly.</p>
+				<div class="catalogue-search">
+					<input type="search" id="catalogue-search-input" placeholder="Search pieces by title..." autocomplete="off" aria-describedby="catalogue-search-status">
+					<p class="catalogue-search-status" id="catalogue-search-status" aria-live="polite"></p>
+				</div>
+				<ul class="catalogue-list">
+					<li class="catalogue-item">
+						<b>Cascader: A Study into Pianism and Motivic Development</b> (2026)<br>
+						<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="cascader-info" onclick="toggleCatalogueFold(this)">More information, link...</button>
+						<div class="catalogue-fold-content" id="cascader-info">
+							<p>Duration: circ. 3 minutes<br>Research project, in collaboration with Peter May, and students of the Royal Academy of Music
+							<br><b><a href="EdwardTaitCascader01122026.pdf" target="_blank">Click here</a></b> to view publication.</p>
+						</div>
+					</li>
 					<li class="catalogue-item">
 						<b>Symphony No. 2 "Propulse"</b> (2026)<br>
 						<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="symphony-2-info" onclick="toggleCatalogueFold(this)">More information, recording...</button>
@@ -673,14 +670,14 @@ x				font-size: 1.45rem;
 							<p>Duration: circ. 8 minutes<br>Premiere: Royal Academy of Music (TBC 2027)
 						</div>
 					</li>
-	                <li class="catalogue-item">
-	                	<b>Rolling the Sun</b> (2026)<br>for solo piano<br>
-	                	<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="rolling-the-sun-info" onclick="toggleCatalogueFold(this)">More information, recording...</button>
-	                	<div class="catalogue-fold-content" id="rolling-the-sun-info">
+					<li class="catalogue-item">
+						<b>Rolling the Sun</b> (2026)<br>for solo piano<br>
+						<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="rolling-the-sun-info" onclick="toggleCatalogueFold(this)">More information, recording...</button>
+						<div class="catalogue-fold-content" id="rolling-the-sun-info">
 							<p>Duration: circ. 4 minutes<br>Premiere: Romsey Music Project, 2026
 							<br><b><a href="https://www.youtube.com/watch?v=nX1L0hK4QYs" target="_blank">Click here</a></b> to listen to a recording.</p>
-	                	</div>
-	                </li>
+						</div>
+					</li>
 					<li class="catalogue-item">
 						Shostakovich <b>March from <i>Children's Notebook</i></b> (2026)<br>arrangement for orchestra<br>
 						<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="march-from-children-s-notebook-info" onclick="toggleCatalogueFold(this)">More information, recording...</button>
@@ -954,14 +951,14 @@ x				font-size: 1.45rem;
 							<p><b><a href="https://soundcloud.com/edward-tait-composing/minuet-on-a-theme-by-ravel" target="_blank">Click here</a></b> to listen to a recording.</p>
 						</div>
 					</li>
-	                <li class="catalogue-item">
-	                	<b>HexRAMeron Variation and Fugue</b> (2024)<br>for six-hand piano<br>
-	                	<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="hexrameron-variation-and-fugue-info" onclick="toggleCatalogueFold(this)">More information, recording...</button>
-	                	<div class="catalogue-fold-content" id="hexrameron-variation-and-fugue-info">
+					<li class="catalogue-item">
+						<b>HexRAMeron Variation and Fugue</b> (2024)<br>for six-hand piano<br>
+						<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="hexrameron-variation-and-fugue-info" onclick="toggleCatalogueFold(this)">More information, recording...</button>
+						<div class="catalogue-fold-content" id="hexrameron-variation-and-fugue-info">
 							<p>Duration: circ. 6 minutes<br>Premiere: Royal Academy of Music, 2025</p>
-	                		<p><b><a href="https://youtu.be/604a_eGNN0o?si=lLIlMaVEGI_-Mabd&t=697" target="_blank">Click here</a></b> to listen to a recording.</p>
-	                	</div>
-	                </li>
+							<p><b><a href="https://youtu.be/604a_eGNN0o?si=lLIlMaVEGI_-Mabd&t=697" target="_blank">Click here</a></b> to listen to a recording.</p>
+						</div>
+					</li>
 	                <li class="catalogue-item">
 	                	<b>Star of the East</b> (2024)<br>for SSAATTBB choir<br>
 	                	<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="star-of-the-east-info" onclick="toggleCatalogueFold(this)">More information, recording...</button>
@@ -1417,27 +1414,7 @@ x				font-size: 1.45rem;
 						</div>
 					</li>
 				</ul>
-	    
-            <div class="catalogue-contact-note">
-                <p>To enquire about scores not listed here, or to purchase specific works in print form, please contact me directly:</p>
-                <p><a href="mailto:edwardtait06@outlook.com">edwardtait06@outlook.com</a></p>
-            </div>
-
 		</section>
-		<section id="publications" class="catalogue-section">
-	    	<h2 class="section-title">Research & Publications</h2>
-				<p class="bio-paragraph">Selected publication available.</p>
-	            <ul class="catalogue-list">
-					<li class="catalogue-item">
-						<b>Cascader: A Study into Pianism and Motivic Development</b> (2026)<br>
-						<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="cascader-info" onclick="toggleCatalogueFold(this)">More information, link</button>
-						<div class="catalogue-fold-content" id="cascader-info">
-							<br><b><a href="EdwardTaitCascader01122026.pdf" target="_blank">Click here</a></b> to view publication.</p>
-						</div>
-					</li>
-				</ul>
-		</section>
-		
 		<section id="events"><h2>Events</h2>
 			<div class="event-item">
 				<button class="fold-toggle" type="button" aria-expanded="false" aria-controls="rep-info" onclick="toggleFold(this)">View repertoire list</button>
