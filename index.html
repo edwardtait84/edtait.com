@@ -4,6 +4,8 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 		<title>Official Website of Edward Tait</title>
+		<link rel="icon" type="image/png" sizes="32x32" href="EdwardTait130524.jpg">
+		<link rel="apple-touch-icon" href="EdwardTait130524.jpg">
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -2614,9 +2616,9 @@
                         item.hidden = !matches;
                         if (matches) visibleCount++;
                     });
-                    catalogueStatus.textContent = !query ? '' :
-                        visibleCount === 0 ? 'No pieces found.' :
-                        visibleCount + (visibleCount === 1 ? ' piece found.' : ' pieces found.');
+					catalogueStatus.textContent = !query ? '' :
+						visibleCount === 0 ? 'No pieces found.' :
+						visibleCount + (visibleCount === 1 ? ' piece found.' :' pieces found.');
                 });
             }
 		</script>
