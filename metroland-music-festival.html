@@ -1,308 +1,358 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>MetroLand Music Festival</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <style>
-      :root {
-        --blue: #1a4e80;
-        --light: #f8fbfe;
-        --bg: #eef4f9
-      }
-      * {
-        box-sizing: border-box
-      }
-      html {
-        scroll-behavior: smooth
-      }
-      body {
-        margin: 0;
-        font-family: Inter,sans-serif;
-        background: linear-gradient(#f7fbff,#eaf2f8);
-        color: #243
-      }
-      nav {
-        position: sticky;
-        top: 0;
-        display: flex;
-        justify-content: center;
-        gap: 1rem;
-        padding: 14px;
-        background: rgba(26,78,128,.88);
-        backdrop-filter: blur(10px);
-        box-shadow: 0 4px 18px rgba(0,0,0,.12)
-      }
-      nav a {
-        color: #fff;
-        text-decoration: none;
-        padding: .55rem .9rem;
-        border-radius: 999px;
-        transition: .25s
-      }
-      nav a:hover {
-        background: rgba(255,255,255,.18)
-      }
-      header {
-        padding: 90px 20px;
-        text-align: center;
-        background: linear-gradient(135deg,#d8e8f6,#f8fbfe)
-      }
-      h1, h2 {
-        font-family: "Cormorant Garamond", serif;
-        color: var(--blue)
-      }
-      h1 {
-        font-size: 4rem;
-        margin: 0
-      }
-      header p {
-        margin: .6rem 0 0
-      }
-      section {
-        max-width: 1000px;
-        margin: 50px auto;
-        padding: 0 22px
-      }
-      .card {
-        background: white;
-        border-radius: 18px;
-        padding: 22px;
-        box-shadow: 0 10px 28px rgba(0,0,0,.08);
-        margin: 18px 0;
-        transition: .25s
-      }
-      .card:hover {
-        transform: translateY(-4px)
-      }
-      .btn {
-        display: inline-block;
-        background: var(--blue);
-        color: #fff;
-        padding: .8rem 1.2rem;
-        border-radius: 999px;
-        text-decoration: none
-      }
-      .team {
-        display: grid;
-        grid-template-columns: repeat(auto-fit,minmax(280px, 1fr));
-        gap: 28px
-      }
-      .team .card img {
-        width: 100%;
-        border-radius: 12px
-      }
-      #gallery { scroll-margin-top: 85px; }
-      .gallery-card { overflow: hidden; padding: 0; }
-      .gallery-heading { padding: 22px 22px 0; }
-      .gallery-frame { position: relative; background: #d8e8f6; }
-      .gallery-slide { display: none; margin: 0; }
-      .gallery-slide.is-active { display: block; animation: galleryFade .55s ease; }
-      .gallery-slide img { display: block; width: 100%; height: clamp(240px, 52vw, 500px); object-fit: cover; }
-      .gallery-slide figcaption { padding: 12px 18px; color: #243; background: #fff; font-size: .95rem; }
-      @keyframes galleryFade { from { opacity: .45; } to { opacity: 1; } }
-      @media (max-width: 600px) {
-        nav { gap: .35rem; flex-wrap: wrap; padding: 10px 6px; }
-        nav a { padding: .5rem .65rem; font-size: .9rem; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .gallery-slide.is-active { animation: none; }
-      }
-      footer {
-        text-align: center;
-        padding: 35px;
-        background: #d8e8f6;
-        margin-top: 60px
-      }
-    </style>
-  </head>
-  <body>
-    <nav aria-label="Main navigation"><a href="#about-festival">About</a><a href="#season27">2027</a><a href="#season26">2026</a><a href="#team">Team</a><a href="#social">Follow</a><a href="#gallery">Gallery</a><a href="#sponsor">Sponsor</a></nav>
-    <header><h1>MetroLand Music Festival</h1><p>Spreading music across London and the Chilterns.</p></header>
-    <section id="about-festival">
-      <h2>About the Festival</h2>
-      <div class="card">
-        <p>The <b>MetroLand Music Festival</b> is a new not-for-profit chamber music festival, raising money for <b>Barnardo’s</b>, a charity that means a great deal to us and the communities we serve. We are based around the historic “Metroland” region, and feature concerts in Amersham, Chalfont St Giles, Harrow and central London. We showcase up-and-coming young musicians, including students and graduates of the most prestigious conservatoires and universities.</p>
-        <p>We like our concerts to appeal to a diverse audience, and they are therefore often themed around timeless topics which are at the heart of our world. We are especially dedicated to performing new music by emerging young composers, and we are in the process of setting up an annual Young Composers Award, to nurture the performance of new music.</p>
-      </div>
-    </section>
-    <section id="season27">
-      <h2>2027 Season</h2>
-      <div class="card">
-        <p>We are currently in the process of planning our 2027 season. Stay tuned on this page for updates!</p>
-      </div>
-      <!---
-      <div class="card">
-        <h3>Conservatoire Showcase</h3>
-        <p>27th February (3pm) ▪ All Saints Church Harrow Weald (HA3 6DQ)</p>
-        <p>Students from the Royal College of Music, violinist Samuel Seetapun and cellist Ivan Cherednichenko Carrillo, perform string duos by Mozart and Handel/Halvorsen, followed by a premiere of Edward Tait's new song cycle Vecits by vocalist Tiffany Qiu and violinist Lisa Archontidi-Tsaldaraki</p>
-        <p>Mozart String Duo No. 1 K. 423
-        <br>Mozart String Duo No. 2 K. 424
-        <br>Handel-Halvorsen Passacaglia
-        <br>Edward Tait Vectis</p>
-        <a class="btn" href="#">Buy Tickets</a>
-      </div>
-      <div class="card">
-        <h3>Samara Prokopp Compositions</h3>
-        <p>7th March (1pm) ▪ St Pancras Clock Tower (NW1 2AR)</p>
-        <p>A recital of fully original compositions by Samara Prokopp, which she will perform herself on the clarinet, alongside fellow clarinettist Ayman Shah and pianist Stephanie Qiao. Approximately an hour in length.</p>
-        <p>Clarinet Sonata No. 2 in Bb Minor
-        <br>Four Miniatures in Three
-        <br>6 Bagatelles for 2 Clarinets
-        <br>Piano Trio No. 1 in Bb Minor
-        <br>Clarinet Concertino in F Minor
-        <br>Arrangement of “Kovacs - Hommage a M. De Falla” for clarinet duet</p>
-        <a class="btn" href="#">Buy Tickets</a>
-      </div>
-      <div class="card">
-        <h3>Harry Jordan & James Mayhew Duo Recital</h3>
-        <p>11th March (6pm) ▪ Chalfont St Giles Parish Church (HP8 4QF)</p>
-        <p>ADD CAPTION</p>
-        <p>Rachmaninov Cello Sonata? Alkan Cello Sonata? Programme TBC (around 45-60 mins)</p>
-        <a class="btn" href="#">Buy Tickets</a>
-      </div>
-      <div class="card">
-        <h3>Peter May Solo Recital</h3>
-        <p>14th March (5:30pm) ▪ Amersham Free Church (HP6 6AJ)</p>
-        <p>ADD CAPTION</p>
-        <p>Programme TBC (around 45-60 mins)</p>
-        <a class="btn" href="#">Buy Tickets</a>
-      </div>
-      <div class="card">
-        <h3>Triple Bill of Beethoven Sonatas</h3>
-        <p>27th March (4pm) ▪ St Pancras Clock Tower (NW1 2AR)</p>
-        <p>Performances of 3 of Beethoven's greatest piano sonatas, by Herman Cerisha, Yazdi Madon and Patrick Townsend, to mark the bicentenary of his death. There will be a short interval before the largest final sonata.</p>
-        <p>Beethoven Piano Sonata No. 21 ‘Waldstein’
-        <br>Beethoven Piano Sonata No. 23 ‘Appassionata’
-        <br>Beethoven Piano Sonata No. 29 ‘Hammerklavier’</p>
-        <a class="btn" href="#">Buy Tickets</a>
-      </div>
-      --->
-      <!--- GENERAL SCHEDULE & NOTICE BOARD:
-      <br>*COMPLETE* Post original sponsorship post, likely around late-September or mid-October
-      <br>Try and fit Vectis, upon agreement, cleverly into the Harrow Weald programme, both in terms of the music and the advertising
-      <br>Politely ask each of our previous sponsors if they would consider sponsoring again, as well as another public announcement, offering both JustGiving and private donation methods, to avoid tax
-      <br>Ask everyone who bought tickets or sponsored the previous year if they would like to be added to mailing list
-      <br>Start putting together these posters, and send to each venue, and maybe performers too, as a draft, partly just to check they’ve not forgotten, so ask all performers for stuff, like bio and photo, first
-      <br>Add to MetroLand Excel spreadsheet that Alan has already transferred me £100 for this coming season, and add all 3 donations, so far, to spreadsheet, as well, or actually, even better, create a new spreadsheet, copying and pasting the same layout, for each new year, or just simplify it, and get onto this code file
-      <br>Complete making posters, remembering to include the logo, which I have used on the social media accounts, on each of the posters, with the words “MetroLand Music Festival” alongside it, photos of the performers, depending on the theme of the concert, and how many performers there are, distance to tube or railway, that it's in aid of Barnardo’s and/or ASHW charity, to buy tickets through barcode or link or both, “Limited tickets available on the door”, “Just 10 minutes walk from the tube” (or however far it is), mention bus, for Harrow Weald, as this is a lot easier to access, “A celebration of music in a historic commuter region”, and perhaps put this on the website as well, make sure the Harrow concert poster and programme includes both charities, reference posters from previous years, as a way of proofreading, check accents for composer and performer names, put cost of tickets, so £10 for most, and free at Clock Tower, and so on, and remember to proofread again, before printing
-      <br>Complete making programmes, remembering to print them in cheap and simple A5 format, use double-sided sheets of paper, include performers, bio, programme and their photos, all of those factors depending on how many people are involved, any programme notes, if we've decided we need them, a tiny little bit about the charity or charities, links to our social media and website, list of our patrons, with many thanks to them, drinks and refreshments and cakes afterwards, only for Harrow and Chalfont, at this current moment), opening the programmes, perhaps, with a “Message from the founder”, which is me, but only if there is enough space on the programme, review programmes from previous years when making each programme, check accents with composers names, and so on, and then proofread, before printing
-      <br>Post spoken video introduction from myself, briefly talking about items in this year’s festival, using hashtags, adding me as collaborator, reposting onto MetroLand story, and same with all concerts, maybe 4, 5 or 6 weeks before first concert, so maybe 15th January, and ask certian other performers if they'll do the same, to create similar videos to this for certain concerts, and repost just spoken introduction onto my personal story
-      <br>Set a standard £40 per performer, since it is for charity, and stick to this, unless we make a larger turnover than we anticipated, such as last year’s increase to £70, or more, as it completely depends
-      <br>Around a month before the season starts, remind anyone who donated over £50 that they are entitled to free tickets to the whole season
-      <br>Post all posters together in a social media post, tagging performers, using hashtags, as well as on mailing list, 3 weeks before first concert
-      <br>Invite Hugh Connor, Fion Berriman, Steve Winter, people on Tait group chat individually, people on Chorleywood group chat individually, Karin Nash, Rachel Quarrey, Fiona the neighbour, Alison Cox, Edward Longstaff and Katie Turrell
-      <br>Ask Martin Clarke to advertise the upcoming season
-      <br>Ask for an advertisement by @roundandaboutmag for the upcoming season
-      <br>Get poster on each church’s bulletin, sign or physical notice board, and website, if applicable, around 2 or 3 weeks before each concert
-      <br>Get posters around each town, e.g. Harris+Hoole, Amersham station notice board, Amersham Owned, our front door and music room, Gails in Chalfont St Giles, and give physical print-outs to Heatherton people, all around 2 or 3 weeks before, or before that even
-      <br>Get an announcement at each church, around 1 or 2 weeks before the given concert
-      <br>Post each poster and set of details onto social media, tagging or collaborating with performers and venue, using hashtags, and similar thing on mailing list, all 1 week before, and remember, since St Pancras concerts have to be private, promote through my mailing list and Peter’s own mailing list, and set all related MetroLand stories and posts to close friends, but adding all followers to close friends, except obviously Clock Tower account, and tell everyone due to play there that all shares need to be private or very low-profile or via word-of-mouth, so definitely no tagging or hashtags of venue, and also, still put on website, but say it’s free, so no need for a booking page, as this is also not allowed
-      <br>Repost each onto Facebook groups, e.g. YourAmersham, Herts & Bucks Arts, Chorleywood Music, Beacon Alumni bulletin IF APPLICABLE, all 1 or 2 weeks before, perhaps even additionally a couple of days before, as well
-      <br>Try and get a clip preview of each performance before each concert, as well as a few spoken previews, on social media, tagging performers, using hashtags, 4 or 5 days before, perhaps
-      <br>Bring Barnardo’s sign and donations basket for all concerts, but especially St Pancras ones
-      <br>Repost each poster onto story, on day of concert, or day before
-      <br>At each concert, in each introductory speech, mention next concert, post-concert drinks and refreshments, and in the last one, announce how much we’ve raised for charity
-      <br>After each concert, social media post of a few photos or clips, tagging or collaborating with performers and venue, using hashtags, 1 day after
-      <br>Do a big final concluding post on social media for whole festival, tagging performers and using hashtags, and similar thing on mailing list, maybe the morning 2 days after, and reposting onto my own personal story
-      <br>As soon as last concert finishes, ask for performers' bank details and preference over card or cash, and do a big payout, for all performers, at the same time
-      <br>Do a short-ish post, on Instagram, Facebook and the mailing list, in late August 2027, annoucing the new changes to the format of the festival, so not as long as most posts, but enough to explain it in-depth, and simply remind people that the festival's going to continue happening again
-      <br>When I've got time, perhaps after the end of a season, consider designing a slightly more unique logo
-      <br>Avoid any concerts on both Easter weekend and Mothering weekend
-      <br>For future festival event ideas, consider a Hugh Davies solo organ recital, a Svetlana Nanda solo or chamber recital, a second performance of HexRAMeron, if this is even practical, a Magnus Karlsson solo clarinet recital, as a segment of a day of the festival, in 2028, doing Shostakovich Trio with Luca and Ivan, taking advantage of local Beacon, Purcell and Chorleywood connections, to gain large audience, a themed “Florestan” and “Eusebius” festival day, with each piece or ensemble or performer exploring the contrast between Schumann’s two personalities, definitely including some of Schumann’s own music, as the centrepiece of that event, an overnight centenary marathon performances of Liszt and Ravel, featuring their entire works, interspersed with new “in response” commissions, a large chamber concert, with myself on piano, featuring Schumann Piano Quintet and the chamber arrangement of Chopin Piano Concerto No. 2, depending on time and scope, and writing my own chamber reduction of Scriabin Piano Concerto, maybe for clarinet, violin, cello and piano, keeping the piano part the same, and get another pianist in to perform this, in the same concert, while keeping the reduction instruments largely the same, so it could be an evening of romantic concerto reductions, and perhaps make this into an ongoing thing in the festival, for people to write their own concerto reductions, to get loads of concertos performed, also stretching to other instruments, as long as it’s a doable instrumentation, a massive 24-hour or 48-hour series of chamber concerts, called Chamberthon, with concerts every 2 hours, the first concert beginning at 9pm, each concert being between 45 and 90 minutes, starting out with a call for recital proposals, and making a judgement on whether to include or not, and a Brahms Sextet No. 1 and Schoenberg Verklarte Nacht pairing in the same concert
-      <br>Consider a festival reformatting plan in time for 2028, hosting an annual festival, alternating between easter and summer, over 2 days, both days at different venues, or perhaps even just 1 day, alternating between Amersham Free Church, Chalfont St Giles Parish Church, All Saints Harrow Weald as well as possibly St Mary’s Old Amersham, probably starting with All Saints Harrow Weald, since it's "free", with a chain of events at each one, over an entire afternoon and/or evening, with audience paying for the whole day, up ticket price to about £15, since it’s so much more music per day, giving me far more time to plan, work and advertise towards, one at a time, hopefully reaching a bigger audience, while keeping a focus on piano and chamber music, and focus on more specialised and creative performance projects, each featuring multiple separate ensembles/performers, so longer concerts with short breaks, more like a mini-festival, and doing a fundraising concert, a more standard solo or chamber recital, at St Pancras Clock Tower, a few months prior, so perhaps November or December, to help raise money to contribute to festival’s budget for that season, perhaps asking Precious to do first one, and perhaps vary the venue of this, asking Beacon or possibly Heatherton about doing the fundraising concert there, and furthermore, putting on composition and piano competitions, like “Young Composer Award” or “Young Musician Award”, every so often, perhaps biannually, with each other every other year, perhaps adjudicated by Andrew, and with the winner receiving a guaranteed performance, once these performances have been formally agreed, and keeping the profit reserve system going, to have a solid base for each new year, and consider applying for proper funding, to establish a professional budget, on a concert-by-concert basis, and the same with competitions, and apply for Finzi Trust Young Musicians Funding, for which the deadlines are on 1st September and 1st February
-      <br>Try and keep MetroLand going for years and years, in some form at least, likely the 2-day-long festival model
-      <br>Eventually, perhaps once I stop the entire festival, turn the website page into a huge MetroLand archive, with every photo, bio, programme, poster, past concert, and so on, and keep this online forever, under same domain name as it is currently, and when I do this, keep the link to the instagram page on this "archive", saying “Note: This account is no longer active”
-      --->
-      <!--- BIOS, JUST FOR STORAGE FOR NOW:
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width,initial-scale=1">
+		<title>MetroLand Music Festival</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+		<style>
+			:root {
+				--blue: #1a4e80;
+				--light: #f8fbfe;
+				--bg: #eef4f9
+			}
+			* {
+				box-sizing: border-box
+			}
+			html {
+				scroll-behavior: smooth
+			}
+			body {
+				margin: 0;
+				font-family: Inter,sans-serif;
+				background: linear-gradient(#f7fbff,#eaf2f8);
+				color: #243
+			}
+			nav {
+				position: sticky;
+				top: 0;
+				display: flex;
+				justify-content: center;
+				gap: 1rem;
+				padding: 14px;
+				background: rgba(26,78,128,.88);
+				backdrop-filter: blur(10px);
+				box-shadow: 0 4px 18px rgba(0,0,0,.12)
+			}
+			nav a {
+				color: #fff;
+				text-decoration: none;
+				padding: .55rem .9rem;
+				border-radius: 999px;
+				transition: .25s
+			}
+			nav a:hover {
+				background: rgba(255,255,255,.18)
+			}
+			header {
+				padding: 90px 20px;
+				text-align: center;
+				background: linear-gradient(135deg,#d8e8f6,#f8fbfe)
+			}
+			h1, h2 {
+				font-family: "Cormorant Garamond", serif;
+				color: var(--blue)
+			}
+			h1 {
+				font-size: 4rem;
+				margin: 0
+			}
+			header p {
+				margin: .6rem 0 0
+			}
+			section {
+				max-width: 1000px;
+				margin: 50px auto;
+				padding: 0 22px
+			}
+			.card {
+				background: white;
+				border-radius: 18px;
+				padding: 22px;
+				box-shadow: 0 10px 28px rgba(0,0,0,.08);
+				margin: 18px 0;
+				transition: .25s
+			}
+			.card:hover {
+				transform: translateY(-4px)
+			}
+			.btn {
+				display: inline-block;
+				background: var(--blue);
+				color: #fff;
+				padding: .8rem 1.2rem;
+				border-radius: 999px;
+				text-decoration: none
+			}
+			.team {
+				display: grid;
+				grid-template-columns: repeat(auto-fit,minmax(280px, 1fr));
+				gap: 28px
+			}
+			.team .card img {
+				width: 100%;
+				border-radius: 12px
+			}
+			#gallery {
+				scroll-margin-top: 85px;
+			}
+			.gallery-card {
+				overflow: hidden;
+				padding: 0;
+			}
+			.gallery-heading {
+				padding: 22px 22px 0;
+			}
+			.gallery-frame {
+				position: relative;
+				background: #d8e8f6;
+			}
+			.gallery-slide {
+				display: none;
+				margin: 0;
+			}
+			.gallery-slide.is-active {
+				display: block;
+				animation: galleryFade .55s ease;
+			}
+			.gallery-slide img {
+				display: block;
+				width: 100%;
+				height: clamp(240px, 52vw, 500px);
+				object-fit: cover;
+			}
+			.gallery-slide figcaption {
+				padding: 12px 18px;
+				color: #243;
+				background: #fff;
+				font-size: .95rem;
+			}
+			@keyframes galleryFade {
+				from {
+					opacity: .45;
+				} to {
+					opacity: 1;
+				}
+			}
+			@media (max-width: 600px) {
+				nav {
+					gap: .35rem;
+					flex-wrap: wrap;
+					padding: 10px 6px;
+				}
+				nav a {
+					padding: .5rem .65rem;
+					font-size: .9rem;
+				}
+			}
+			@media (prefers-reduced-motion: reduce) {
+				.gallery-slide.is-active {
+					animation: none;
+				}
+			}
+			footer {
+				text-align: center;
+				padding: 35px;
+				background: #d8e8f6;
+				margin-top: 60px
+			}
+		</style>
+	</head>
+	<body>
+		<nav aria-label="Main navigation">
+			<a href="#about-festival">About</a>
+			<a href="#season27">2027</a>
+			<a href="#season26">2026</a>
+			<a href="#team">Team</a>
+			<a href="#social">Follow</a>
+			<a href="#gallery">Gallery</a>
+			<a href="#sponsor">Sponsor</a>
+		</nav>
+		<header><h1>MetroLand Music Festival</h1><p>Spreading music across London and the Chilterns.</p></header>
+		<section id="about-festival">
+			<h2>About the Festival</h2>
+			<div class="card">
+				<p>The <b>MetroLand Music Festival</b> is a new not-for-profit chamber music festival, raising money for <b>Barnardo’s</b>, a charity that means a great deal to us and the communities we serve. We are based around the historic “Metroland” region, and feature concerts in Amersham, Chalfont St Giles, Harrow and central London. We showcase up-and-coming young musicians, including students and graduates of the most prestigious conservatoires and universities.</p>
+				<p>We like our concerts to appeal to a diverse audience, and they are therefore often themed around timeless topics which are at the heart of our world. We are especially dedicated to performing new music by emerging young composers, and we are in the process of setting up an annual Young Composers Award, to nurture the performance of new music.</p>
+			</div>
+		</section>
+		<section id="season27">
+			<h2>2027 Season</h2>
+			<div class="card">
+				<p>We are currently in the process of planning our 2027 season. Stay tuned on this page for updates!</p>
+			</div>
+			<!---
+			<div class="card">
+			<h3>Conservatoire Showcase</h3>
+			<p>27th February (3pm) ▪ All Saints Church Harrow Weald (HA3 6DQ)</p>
+			<p>Students from the Royal College of Music, violinist Samuel Seetapun and cellist Ivan Cherednichenko Carrillo, perform string duos by Mozart and Handel/Halvorsen, followed by a premiere of Edward Tait's new song cycle Vecits by vocalist Tiffany Qiu and violinist Lisa Archontidi-Tsaldaraki</p>
+			<p>Mozart String Duo No. 1 K. 423
+			<br>Mozart String Duo No. 2 K. 424
+			<br>Handel-Halvorsen Passacaglia
+			<br>Edward Tait Vectis</p>
+			<a class="btn" href="#">Buy Tickets</a>
+			</div>
+			<div class="card">
+			<h3>Samara Prokopp Compositions</h3>
+			<p>7th March (1pm) ▪ St Pancras Clock Tower (NW1 2AR)</p>
+			<p>A recital of fully original compositions by Samara Prokopp, which she will perform herself on the clarinet, alongside fellow clarinettist Ayman Shah and pianist Stephanie Qiao. Approximately an hour in length.</p>
+			<p>Clarinet Sonata No. 2 in Bb Minor
+			<br>Four Miniatures in Three
+			<br>6 Bagatelles for 2 Clarinets
+			<br>Piano Trio No. 1 in Bb Minor
+			<br>Clarinet Concertino in F Minor
+			<br>Arrangement of “Kovacs - Hommage a M. De Falla” for clarinet duet</p>
+			<a class="btn" href="#">Buy Tickets</a>
+			</div>
+			<div class="card">
+			<h3>Harry Jordan & James Mayhew Duo Recital</h3>
+			<p>11th March (6pm) ▪ Chalfont St Giles Parish Church (HP8 4QF)</p>
+			<p>ADD CAPTION</p>
+			<p>Rachmaninov Cello Sonata? Alkan Cello Sonata? Programme TBC (around 45-60 mins)</p>
+			<a class="btn" href="#">Buy Tickets</a>
+			</div>
+			<div class="card">
+			<h3>Peter May Solo Recital</h3>
+			<p>14th March (5:30pm) ▪ Amersham Free Church (HP6 6AJ)</p>
+			<p>ADD CAPTION</p>
+			<p>Programme TBC (around 45-60 mins)</p>
+			<a class="btn" href="#">Buy Tickets</a>
+			</div>
+			<div class="card">
+			<h3>Triple Bill of Beethoven Sonatas</h3>
+			<p>27th March (4pm) ▪ St Pancras Clock Tower (NW1 2AR)</p>
+			<p>Performances of 3 of Beethoven's greatest piano sonatas, by Herman Cerisha, Yazdi Madon and Patrick Townsend, to mark the bicentenary of his death. There will be a short interval before the largest final sonata.</p>
+			<p>Beethoven Piano Sonata No. 21 ‘Waldstein’
+			<br>Beethoven Piano Sonata No. 23 ‘Appassionata’
+			<br>Beethoven Piano Sonata No. 29 ‘Hammerklavier’</p>
+			<a class="btn" href="#">Buy Tickets</a>
+			</div>
+			--->
+			<!--- GENERAL SCHEDULE & NOTICE BOARD:
+			<br>*COMPLETE* Post original sponsorship post, likely around late-September or mid-October
+			<br>In the special case of 2027, do an advert for the launch of Peter's album, in advance, saying to also come to his MetroLand recital, perhaps even getting him to do his spoken introduction about this exact thing, more like in late January or early February
+			<br>Try and fit Vectis, upon agreement, cleverly into the Harrow Weald programme, both in terms of the music and the advertising
+			<br>Politely ask each of our previous sponsors if they would consider sponsoring again, as well as another public announcement, offering both JustGiving and private donation methods, to avoid tax
+			<br>Ask everyone who bought tickets or sponsored the previous year if they would like to be added to mailing list
+			<br>Start putting together these posters, and send to each venue, and maybe performers too, as a draft, partly just to check they’ve not forgotten, so ask all performers for stuff, like bio and photo, first
+			<br>Add to MetroLand Excel spreadsheet that Alan has already transferred me £100 for this coming season, and add all 3 donations, so far, to spreadsheet, as well, or actually, even better, create a new spreadsheet, copying and pasting the same layout, for each new year, or just simplify it, and get onto this code file
+			<br>Complete making posters, remembering to include the logo, which I have used on the social media accounts, on each of the posters, with the words “MetroLand Music Festival” alongside it, photos of the performers, depending on the theme of the concert, and how many performers there are, distance to tube or railway, that it's in aid of Barnardo’s and/or ASHW charity, to buy tickets through barcode or link or both, “Limited tickets available on the door”, “Just 10 minutes walk from the tube” (or however far it is), mention bus, for Harrow Weald, as this is a lot easier to access, “A celebration of music in a historic commuter region”, and perhaps put this on the website as well, make sure the Harrow concert poster and programme includes both charities, reference posters from previous years, as a way of proofreading, check accents for composer and performer names, put cost of tickets, so £10 for most, and free at Clock Tower, and so on, and remember to proofread again, before printing
+			<br>Complete making programmes, remembering to print them in cheap and simple A5 format, use double-sided sheets of paper, include performers, bio, programme and their photos, all of those factors depending on how many people are involved, any programme notes, if we've decided we need them, a tiny little bit about the charity or charities, links to our social media and website, list of our patrons, with many thanks to them, drinks and refreshments and cakes afterwards, only for Harrow and Chalfont, at this current moment), opening the programmes, perhaps, with a “Message from the founder”, which is me, but only if there is enough space on the programme, review programmes from previous years when making each programme, check accents with composers names, and so on, and then proofread, before printing
+			<br>Post spoken video introduction from myself, briefly talking about items in this year’s festival, using hashtags, adding me as collaborator, reposting onto MetroLand story, and same with all concerts, maybe 4, 5 or 6 weeks before first concert, so maybe 15th January, and ask certian other performers if they'll do the same, to create similar videos to this for certain concerts, and repost just spoken introduction onto my personal story
+			<br>Set a standard £40 per performer, since it is for charity, and stick to this, unless we make a larger turnover than we anticipated, such as last year’s increase to £70, or more, as it completely depends
+			<br>Around a month before the season starts, remind anyone who donated over £50 that they are entitled to free tickets to the whole season
+			<br>Post all posters together in a social media post, tagging performers, using hashtags, as well as on mailing list, 3 weeks before first concert
+			<br>Invite Hugh Connor, Fion Berriman, Steve Winter, people on Tait group chat individually, people on Chorleywood group chat individually, Karin Nash, Rachel Quarrey, Fiona the neighbour, Alison Cox, Edward Longstaff and Katie Turrell
+			<br>Ask Martin Clarke to advertise the upcoming season
+			<br>Ask for an advertisement by @roundandaboutmag for the upcoming season
+			<br>Get poster on each church’s bulletin, sign or physical notice board, and website, if applicable, around 2 or 3 weeks before each concert
+			<br>Get posters around each town, e.g. Harris+Hoole, Amersham station notice board, Amersham Owned, our front door and music room, Gails in Chalfont St Giles, and give physical print-outs to Heatherton people, all around 2 or 3 weeks before, or before that even
+			<br>Get an announcement at each church, around 1 or 2 weeks before the given concert
+			<br>Post each poster and set of details onto social media, tagging or collaborating with performers and venue, using hashtags, and similar thing on mailing list, all 1 week before, and remember, since St Pancras concerts have to be private, promote through my mailing list and Peter’s own mailing list, and set all related MetroLand stories and posts to close friends, but adding all followers to close friends, except obviously Clock Tower account, and tell everyone due to play there that all shares need to be private or very low-profile or via word-of-mouth, so definitely no tagging or hashtags of venue, and also, still put on website, but say it’s free, so no need for a booking page, as this is also not allowed
+			<br>Repost each onto Facebook groups, e.g. YourAmersham, Herts & Bucks Arts, Chorleywood Music, Beacon Alumni bulletin IF APPLICABLE, all 1 or 2 weeks before, perhaps even additionally a couple of days before, as well
+			<br>Try and get a clip preview of each performance before each concert, as well as a few spoken previews, on social media, tagging performers, using hashtags, 4 or 5 days before, perhaps
+			<br>Bring Barnardo’s sign and donations basket for all concerts, but especially St Pancras ones
+			<br>Repost each poster onto story, on day of concert, or day before
+			<br>At each concert, in each introductory speech, mention next concert, post-concert drinks and refreshments, and in the last one, announce how much we’ve raised for charity
+			<br>After each concert, social media post of a few photos or clips, tagging or collaborating with performers and venue, using hashtags, 1 day after
+			<br>Do a big final concluding post on social media for whole festival, tagging performers and using hashtags, and similar thing on mailing list, maybe the morning 2 days after, and reposting onto my own personal story
+			<br>As soon as last concert finishes, ask for performers' bank details and preference over card or cash, and do a big payout, for all performers, at the same time
+			<br>Do a short-ish post, on Instagram, Facebook and the mailing list, in late August 2027, annoucing the new changes to the format of the festival, so not as long as most posts, but enough to explain it in-depth, and simply remind people that the festival's going to continue happening again
+    			<br>When I've got time, perhaps after the end of a season, consider designing a slightly more unique logo
+			<br>Avoid any concerts on both Easter weekend and Mothering weekend
+			<br>For future festival event ideas, consider a Hugh Davies solo organ recital, a Svetlana Nanda solo or chamber recital, a second performance of HexRAMeron, if this is even practical, a Magnus Karlsson solo clarinet recital, as a segment of a day of the festival, in 2028, doing Shostakovich Trio with Luca and Ivan, taking advantage of local Beacon, Purcell and Chorleywood connections, to gain large audience, a themed “Florestan” and “Eusebius” festival day, with each piece or ensemble or performer exploring the contrast between Schumann’s two personalities, definitely including some of Schumann’s own music, as the centrepiece of that event, an overnight centenary marathon performances of Liszt and Ravel, featuring their entire works, interspersed with new “in response” commissions, a large chamber concert, with myself on piano, featuring Schumann Piano Quintet and the chamber arrangement of Chopin Piano Concerto No. 2, depending on time and scope, and writing my own chamber reduction of Scriabin Piano Concerto, maybe for clarinet, violin, cello and piano, keeping the piano part the same, and get another pianist in to perform this, in the same concert, while keeping the reduction instruments largely the same, so it could be an evening of romantic concerto reductions, and perhaps make this into an ongoing thing in the festival, for people to write their own concerto reductions, to get loads of concertos performed, also stretching to other instruments, as long as it’s a doable instrumentation, a massive 24-hour or 48-hour series of chamber concerts, called Chamberthon, with concerts every 2 hours, the first concert beginning at 9pm, each concert being between 45 and 90 minutes, starting out with a call for recital proposals, and making a judgement on whether to include or not, and a Brahms Sextet No. 1 and Schoenberg Verklarte Nacht pairing in the same concert
+			<br>Consider a festival reformatting plan in time for 2028, hosting an annual festival, alternating between easter and summer, over 2 days, both days at different venues, or perhaps even just 1 day, alternating between Amersham Free Church, Chalfont St Giles Parish Church, All Saints Harrow Weald as well as possibly St Mary’s Old Amersham, probably starting with All Saints Harrow Weald, since it's "free", with a chain of events at each one, over an entire afternoon and/or evening, with audience paying for the whole day, up ticket price to about £15, since it’s so much more music per day, giving me far more time to plan, work and advertise towards, one at a time, hopefully reaching a bigger audience, while keeping a focus on piano and chamber music, and focus on more specialised and creative performance projects, each featuring multiple separate ensembles/performers, so longer concerts with short breaks, more like a mini-festival, and doing a fundraising concert, a more standard solo or chamber recital, at St Pancras Clock Tower, a few months prior, so perhaps November or December, to help raise money to contribute to festival’s budget for that season, perhaps asking Precious to do first one, and perhaps vary the venue of this, asking Beacon or possibly Heatherton about doing the fundraising concert there, and furthermore, putting on composition and piano competitions, like “Young Composer Award” or “Young Musician Award”, every so often, perhaps biannually, with each other every other year, perhaps adjudicated by Andrew, and with the winner receiving a guaranteed performance, once these performances have been formally agreed, and keeping the profit reserve system going, to have a solid base for each new year, and consider applying for proper funding, to establish a professional budget, on a concert-by-concert basis, and the same with competitions, and apply for Finzi Trust Young Musicians Funding, for which the deadlines are on 1st September and 1st February
+			<br>Try and keep MetroLand going for years and years, in some form at least, likely the 2-day-long festival model
+			<br>Eventually, perhaps once I stop the entire festival, turn the website page into a huge MetroLand archive, with every photo, bio, programme, poster, past concert, and so on, and keep this online forever, under same domain name as it is currently, and when I do this, keep the link to the instagram page on this "archive", saying “Note: This account is no longer active”
+			--->
+			<!--- BIOS, JUST FOR STORAGE FOR NOW:
 
-      Ayman Shah is a Pakistani-Bangladeshi clarinettist currently studying at The Purcell School, where he studies with Stephen Williams. Having begun playing the clarinet at the age of seven, he has developed a passion for both orchestral and chamber music, performing regularly across the UK and Europe.
-      Ayman is Principal Clarinet of the Chineke! Junior Orchestra, performing challenging orchestral repertoire alongside talented young musicians and leading professional artists. His performances have taken him to prestigious venues including the Royal Festival Hall, Cadogan Hall and Wigmore Hall, where he made his chamber soloist debut.
-      Alongside his orchestral work, Ayman has explored jazz, saxophone and musical theatre, broadening his musical interests and versatility. He has also collaborated with Sony Studios following his band’s success in winning Battle of the Bands.
-      Having recently received scholarship offers from every conservatoire to which he auditioned, Ayman looks forward to continuing his musical development at higher education level.
+			Ayman Shah is a Pakistani-Bangladeshi clarinettist currently studying at The Purcell School, where he studies with Stephen Williams. Having begun playing the clarinet at the age of seven, he has developed a passion for both orchestral and chamber music, performing regularly across the UK and Europe.
+			Ayman is Principal Clarinet of the Chineke! Junior Orchestra, performing challenging orchestral repertoire alongside talented young musicians and leading professional artists. His performances have taken him to prestigious venues including the Royal Festival Hall, Cadogan Hall and Wigmore Hall, where he made his chamber soloist debut.
+			Alongside his orchestral work, Ayman has explored jazz, saxophone and musical theatre, broadening his musical interests and versatility. He has also collaborated with Sony Studios following his band’s success in winning Battle of the Bands.
+			Having recently received scholarship offers from every conservatoire to which he auditioned, Ayman looks forward to continuing his musical development at higher education level.
 
-      Born in China in 2008, Stephanie Qiao is currently studying under the renowned pianist and educator William Fong at The Purcell School for Young Musicians.
-      Stephanie has received numerous accolades in both national and international competitions. Most notably, she was awarded First Prize and Best Contemporary Performance in Category II at the XII International Balys Dvarionas Competition for Young Pianists, as well as the ESO Concerto Award.
-      Her performance experience is extensive. She has given solo recitals across cities in China including Beijing, Qingdao, and Quanzhou, and has appeared as a concerto soloist with orchestras. Since joining The Purcell School, Stephanie has performed at prestigious venues and festivals such as Wigmore Hall, the Lichfield Festival, and the Sicily Music Festival, among others.
+			Born in China in 2008, Stephanie Qiao is currently studying under the renowned pianist and educator William Fong at The Purcell School for Young Musicians.
+			Stephanie has received numerous accolades in both national and international competitions. Most notably, she was awarded First Prize and Best Contemporary Performance in Category II at the XII International Balys Dvarionas Competition for Young Pianists, as well as the ESO Concerto Award.
+			Her performance experience is extensive. She has given solo recitals across cities in China including Beijing, Qingdao, and Quanzhou, and has appeared as a concerto soloist with orchestras. Since joining The Purcell School, Stephanie has performed at prestigious venues and festivals such as Wigmore Hall, the Lichfield Festival, and the Sicily Music Festival, among others.
 
-      Samsara Prokopp is a German-Bangladeshi composer and clarinettist currently studying at The Purcell School. Her compositions have received recognition in several competitions, including winning the Elgar Festival Young Composer Competition in 2023 and being Highly Commended in the 2026 Royal Holloway Young Composer Competition. In 2026, she was awarded the Associate Diploma in Composition (ALCM) from the London College of Music. Her compositions span solo, chamber and orchestral works.
-      As a performer, Samsara made her chamber soloist debut at Wigmore Hall in 2026 and has appeared as a soloist with orchestra, as well as performing extensively in chamber and orchestral settings. She was Principal Clarinet of the Juilliard School Summer Orchestra in a performance of Stravinsky’s complete The Firebird Suite, and previously held the position of Principal Clarinet with the National Children’s Orchestra of Great Britain. In 2026, she received the John McIntosh Award from the English Schools Orchestra in recognition of her contribution to music.
+			Samsara Prokopp is a German-Bangladeshi composer and clarinettist currently studying at The Purcell School. Her compositions have received recognition in several competitions, including winning the Elgar Festival Young Composer Competition in 2023 and being Highly Commended in the 2026 Royal Holloway Young Composer Competition. In 2026, she was awarded the Associate Diploma in Composition (ALCM) from the London College of Music. Her compositions span solo, chamber and orchestral works.
+			As a performer, Samsara made her chamber soloist debut at Wigmore Hall in 2026 and has appeared as a soloist with orchestra, as well as performing extensively in chamber and orchestral settings. She was Principal Clarinet of the Juilliard School Summer Orchestra in a performance of Stravinsky’s complete The Firebird Suite, and previously held the position of Principal Clarinet with the National Children’s Orchestra of Great Britain. In 2026, she received the John McIntosh Award from the English Schools Orchestra in recognition of her contribution to music.
 
-      Peter May is a solo pianist, chamber musician, accompanist and teacher. He is currently studying piano at the Royal Academy of Music under Professor Colin Stone, where he has been awarded the Hargreaves and Ball Scholarship.
-      Peter began learning the piano when he was six years old, and from the age of eight he studied under the critically-acclaimed pianist, Sebastian Stanley. In 2021, Peter was awarded his DipABRSM in Piano Performance. He has had success in many piano competitions, winning numerous prizes, and in 2026 was a semi-finalist in the Royal Over-Seas League. He has performed widely in concerts and recitals, including in the Summer Piano Festival at the Royal Academy of Music and in such renowned venues as Steinway Hall, Duke’s Hall, Angela Burgess Recital Hall, Southwark Cathedral and St Albans Cathedral, performing in the latter Mozart’s Double Piano Concerto in E-flat major. Peter added to his concerto repertoire with a highly-rated performance of Grieg’s piano concerto. Now in his third year at the Royal Academy of Music, Peter has participated in many masterclasses and concerts, and curated, composed and performed in a project for six-hand piano music. He has participated in masterclasses taught by Christopher Elton, Christoph Eschenbach, Ian Fountain, Rustem Hayroudinoff, Rolf Hind, Steven Osborne, Charles Owen, Vitaly Pisarenko, Pascal Rogé and Martino Tirimo.
-      Peter enjoys playing in chamber ensembles, with notable performances of Schubert’s “Trout” Quintet, Schumann’s Piano Quintet in E-flat major and Bach’s Brandenburg Concerto No. 3. He also enjoys accompanying, having collaborated with singers, strings, woodwind and brass. Besides the piano, he also plays the harpsichord and organ, and he composes. Peter has a keen interest in many different musical styles and periods, and particularly enjoys playing the music of Schubert, Liszt, Bach and Beethoven.
+			Peter May is a solo pianist, chamber musician, accompanist and teacher. He is currently studying piano at the Royal Academy of Music under Professor Colin Stone, where he has been awarded the Hargreaves and Ball Scholarship.
+			Peter began learning the piano when he was six years old, and from the age of eight he studied under the critically-acclaimed pianist, Sebastian Stanley. In 2021, Peter was awarded his DipABRSM in Piano Performance. He has had success in many piano competitions, winning numerous prizes, and in 2026 was a semi-finalist in the Royal Over-Seas League. He has performed widely in concerts and recitals, including in the Summer Piano Festival at the Royal Academy of Music and in such renowned venues as Steinway Hall, Duke’s Hall, Angela Burgess Recital Hall, Southwark Cathedral and St Albans Cathedral, performing in the latter Mozart’s Double Piano Concerto in E-flat major. Peter added to his concerto repertoire with a highly-rated performance of Grieg’s piano concerto. Now in his third year at the Royal Academy of Music, Peter has participated in many masterclasses and concerts, and curated, composed and performed in a project for six-hand piano music. He has participated in masterclasses taught by Christopher Elton, Christoph Eschenbach, Ian Fountain, Rustem Hayroudinoff, Rolf Hind, Steven Osborne, Charles Owen, Vitaly Pisarenko, Pascal Rogé and Martino Tirimo.
+			Peter enjoys playing in chamber ensembles, with notable performances of Schubert’s “Trout” Quintet, Schumann’s Piano Quintet in E-flat major and Bach’s Brandenburg Concerto No. 3. He also enjoys accompanying, having collaborated with singers, strings, woodwind and brass. Besides the piano, he also plays the harpsichord and organ, and he composes. Peter has a keen interest in many different musical styles and periods, and particularly enjoys playing the music of Schubert, Liszt, Bach and Beethoven.
 
-      Yazdi grew up in Buckinghamshire and is the youngest of three musical siblings. His formative education was at the Purcell School for Young Musicians, where he studied piano with Patsy Toh from 2017 to 2025. He is currently pursuing his undergraduate studies in Piano Performance at the Royal College of Music under the tutelage of Professor Gordon Fergus-Thompson.
-      Yazdi has performed across the UK and Europe, with appearances at renowned concert halls, including the Wigmore Hall, Elgar Room, Brasov Philharmonic, Muskiverein Wien and Salzburg Mozarteum. In 2026 he made his recital debut in Brussels and was a Young Artist Finalist at the Samson François International Piano Competition in France. He has also appeared as a concerto soloist with orchestras, most recently performing Prokofiev Piano Concerto No.3 with the Reading Symphony Orchestra.
+			Yazdi grew up in Buckinghamshire and is the youngest of three musical siblings. His formative education was at the Purcell School for Young Musicians, where he studied piano with Patsy Toh from 2017 to 2025. He is currently pursuing his undergraduate studies in Piano Performance at the Royal College of Music under the tutelage of Professor Gordon Fergus-Thompson.
+			Yazdi has performed across the UK and Europe, with appearances at renowned concert halls, including the Wigmore Hall, Elgar Room, Brasov Philharmonic, Muskiverein Wien and Salzburg Mozarteum. In 2026 he made his recital debut in Brussels and was a Young Artist Finalist at the Samson François International Piano Competition in France. He has also appeared as a concerto soloist with orchestras, most recently performing Prokofiev Piano Concerto No.3 with the Reading Symphony Orchestra.
 
-      Patrick Hideomi Townsend: Patrick is a British-Japanese pianist studying at the Royal Academy of Music in London with full scholarship under Joanna MacGregor. He has performed internationally across the uk, Europe and Japan. He performed Prokofiev Piano Concerto 1 and 2 with Chetham’s Symphony orchestra back when he studied at Chetham’s school of Music under Murray McLachlan. He is a frequent prizewinner of international competitions. Patrick is famous for his fiery, explosive, expressive and high voltage playing style that makes  his playing very thrilling to listen to.
+			Patrick Hideomi Townsend: Patrick is a British-Japanese pianist studying at the Royal Academy of Music in London with full scholarship under Joanna MacGregor. He has performed internationally across the uk, Europe and Japan. He performed Prokofiev Piano Concerto 1 and 2 with Chetham’s Symphony orchestra back when he studied at Chetham’s school of Music under Murray McLachlan. He is a frequent prizewinner of international competitions. Patrick is famous for his fiery, explosive, expressive and high voltage playing style that makes  his playing very thrilling to listen to.
 
-      --->
-      <!---
-      <br>2026 Sponsors:
-      <br>Nicola Tait-Baxter - £30 - JustGiving - Anonymous
-      <br>Charles Tait - £50 - JustGiving - Anonymous
-      <br>Alan Baskeyfield - £100 - Cash - Credited - Over £50 = entitled to free tickets!
-      <br>Tiffany Qiu/Elliot Teo - £25 - JustGiving - Credited - Over £50 = entitled to free tickets!
-      <br>Danya Rushton - £10 - JustGiving - Anonymous
-      <br>Anne/Cliff Baxter - £20 - Cash - Anonymous
-      <br>TOTAL SPONSORSHIP: £235
-      
-      <br>2026 Hire Cost:
-      <br>St Pancras Clock Tower - £0
-      <br>All Saints Harrow Weald - £0 (*VOID THIS YEAR* Half of total profits from concert go to ASHW charity!)
-      <br>Chalfont St Giles Parish Church - £85
-      <br>Amersham Free Church - £106.8
-      <br>TOTAL HIRE COSTS: £191.8
+			--->
+			<!---
+			<br>2026 Sponsors:
+			<br>Nicola Tait-Baxter - £30 - JustGiving - Anonymous
+			<br>Charles Tait - £50 - JustGiving - Anonymous
+			<br>Alan Baskeyfield - £100 - Cash - Credited - Over £50 = entitled to free tickets!
+			<br>Tiffany Qiu/Elliot Teo - £25 - JustGiving - Credited - Over £50 = entitled to free tickets!
+			<br>Danya Rushton - £10 - JustGiving - Anonymous
+			<br>Anne/Cliff Baxter - £20 - Cash - Anonymous
+			<br>TOTAL SPONSORSHIP: £235
 
-      <br>2026 printing cost:
-      <br>Printing posters for 4th concert - 10 posters = £8.70
-      <br>Printing programmes for 1st concert - 20 posters = £8.70
-      <br>Printing programmes for 2nd concert - 30 posters = £13.27
-      <br>Printing programmes for 3rd concert - 30 posters = £13.28
-      <br>Printing programmes for 4th concert - 20 posters = £8.85
-      <br>TOTAL PRINTING COSTS: £52.8
+			<br>2026 Hire Cost:
+			<br>St Pancras Clock Tower - £0
+			<br>All Saints Harrow Weald - £0 (*VOID THIS YEAR* Half of total profits from concert go to ASHW charity!)
+			<br>Chalfont St Giles Parish Church - £85
+			<br>Amersham Free Church - £106.8
+			<br>TOTAL HIRE COSTS: £191.8
 
-      <br>2026 paying artists:
-      <br>Yazdi Madon - £40
-      <br>Edward Harris-Brown - £70
-      <br>Harold Lee - £70
-      <br>James Mayhew - £70
-      <br>Luca Weed - £40
-      <br>Edward Tait - £70
-      <br>TOTAL ARTIST FEES: £360
+			<br>2026 printing cost:
+			<br>Printing posters for 4th concert - 10 posters = £8.70
+			<br>Printing programmes for 1st concert - 20 posters = £8.70
+			<br>Printing programmes for 2nd concert - 30 posters = £13.27
+			<br>Printing programmes for 3rd concert - 30 posters = £13.28
+			<br>Printing programmes for 4th concert - 20 posters = £8.85
+			<br>TOTAL PRINTING COSTS: £52.8
 
-      <br>2026 ticket sales:
-      <br>St Pancras:
-      <br>Adult tickets sold (free): N/A
-      <br>Student (16-25) tickets sold (free): N/A
-      <br>Child tickets sold (free): N/A
-      <br>Donations: £145
-      <br>Total revenue for concert: £145
-      <br>Pre-booked ticket-holders (doesn't impact statistics): Charles Tait (entitled), Alan Baskeyfield (entitled), Kelly Darcy x3, Ken Fuller x2, Shashe Golob, Trudi Johnson x3, Brian Kerr x2, Fiona Madon x4, Shirin Madon-Michael, Chris Mannering x2, K Saunders, Kathryn Schofield, Caroline Tait, Guy Watson x2
-      <br>Harrow:
-      <br>Adult tickets sold (£10): 7
-      <br>Student (16-25) tickets sold (£8): 0
-      <br>Child tickets sold (free): 0
-      <br>Donations: £33
-      <br>Total revenue for concert: £103
-      <br>Pre-booked ticket-holders (doesn't impact statistics): Charles Tait (entitled), Alan Baskeyfield (entitled), Kate Palmer-Harris x2, Nicola Tait
-      <br>Chalfont:
-      <br>Adult tickets sold (£10): 18
-      <br>Student (16-25) tickets sold (£8): 0
-      <br>Child tickets sold (free): 0
-      <br>Donations: £15
-      <br>Total revenue for concert: £195
-      <br>Pre-booked ticket-holders (doesn't impact statistics): Charles Tait (entitled), Alan Baskeyfield (entitled), Julie Pearson, Oscar (Harold comp)
-      <br>Amersham:
-      <br>Adult tickets sold (£10): 21
-      <br>Student (16-25) tickets sold (£8): 4
-      <br>Child tickets sold (free): 0
-      <br>Donations: £85
-      <br>Total revenue for concert: £327
+			<br>2026 paying artists:
+			<br>Yazdi Madon - £40
+			<br>Edward Harris-Brown - £70
+			<br>Harold Lee - £70
+			<br>James Mayhew - £70
+			<br>Luca Weed - £40
+			<br>Edward Tait - £70
+			<br>TOTAL ARTIST FEES: £360
+
+			<br>2026 ticket sales:
+			<br>St Pancras:
+			<br>Adult tickets sold (free): N/A
+			<br>Student (16-25) tickets sold (free): N/A
+			<br>Child tickets sold (free): N/A
+			<br>Donations: £145
+			<br>Total revenue for concert: £145
+			<br>Pre-booked ticket-holders (doesn't impact statistics): Charles Tait (entitled), Alan Baskeyfield (entitled), Kelly Darcy x3, Ken Fuller x2, Shashe Golob, Trudi Johnson x3, Brian Kerr x2, Fiona Madon x4, Shirin Madon-Michael, Chris Mannering x2, K Saunders, Kathryn Schofield, Caroline Tait, Guy Watson x2
+			<br>Harrow:
+			<br>Adult tickets sold (£10): 7
+			<br>Student (16-25) tickets sold (£8): 0
+			<br>Child tickets sold (free): 0
+			<br>Donations: £33
+			<br>Total revenue for concert: £103
+			<br>Pre-booked ticket-holders (doesn't impact statistics): Charles Tait (entitled), Alan Baskeyfield (entitled), Kate Palmer-Harris x2, Nicola Tait
+			<br>Chalfont:
+			<br>Adult tickets sold (£10): 18
+			<br>Student (16-25) tickets sold (£8): 0
+			<br>Child tickets sold (free): 0
+			<br>Donations: £15
+			<br>Total revenue for concert: £195
+			<br>Pre-booked ticket-holders (doesn't impact statistics): Charles Tait (entitled), Alan Baskeyfield (entitled), Julie Pearson, Oscar (Harold comp)
+			<br>Amersham:
+			<br>Adult tickets sold (£10): 21
+			<br>Student (16-25) tickets sold (£8): 4
+			<br>Child tickets sold (free): 0
+			<br>Donations: £85
+			<br>Total revenue for concert: £327
       <br>Pre-booked ticket-holders (doesn't impact statistics): Charles Tait (entitled), Alan (entitled), Hugh Connor, Miki Weed, Justin Weed, Nicola Tait, Sally Alford, Beverley Underwood x2, Pamela Smith x2, Suzanne Weed x2, Sarah Campbell x3, Susan Garner Boyes-Korkis x4
       <br>TOTAL MADE FROM CONCERTS: £770
 
