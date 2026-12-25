@@ -636,82 +636,76 @@
 					transition: none;
 				}
 			}
-
-
-/* References page */
-#references {
-    display: none;
-    max-width: 950px;
-    margin: auto;
-    padding: 5rem 1.5rem;
-}
-
-#references:target {
-    display: block;
-}
-
-body:has(#references:target) > section:not(#references),
-body:has(#references:target) > footer {
-    display: none;
-}
-
-#references h2 {
-    font-family: Georgia, serif;
-    font-size: 2.8rem;
-    font-weight: 500;
-    margin-bottom: 2rem;
-}
-
-.reference-category {
-    margin-bottom: 3rem;
-}
-
-.reference-category h3 {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 2rem;
-    font-weight: 500;
-    margin-bottom: 1.5rem;
-    border-bottom: 1px solid #ddd;
-    padding-bottom: 0.75rem;
-}
-
-.reference-item {
-    margin-bottom: 2rem;
-}
-
-.reference-item p {
-    color: #555;
-    line-height: 1.85;
-}
-
-.reference-author {
-    margin-top: 0.5rem;
-    text-align: right;
-    font-style: italic;
-}
-
-.references-back {
-    display: inline-block;
-    margin-top: 1rem;
-    border: 1px solid #222;
-    padding: 0.8rem 1.5rem;
-    transition: 0.3s;
-}
-
-.references-back:hover {
-    background: #222;
-    color: #fff;
-}
-
-@media (max-width: 768px) {
-    #references h2 {
-        font-size: 2.2rem;
-    }
-}
-
-
-
 			
+			#references {
+				display: none;
+				max-width: 950px;
+				margin: auto;
+				padding: 5rem 1.5rem;
+			}
+
+			#references:target {
+				display: block;
+			}
+
+			body:has(#references:target) > section:not(#references),
+			body:has(#references:target) > footer {
+				display: none;
+			}
+
+			#references h2 {
+				font-family: Georgia, serif;
+				font-size: 2.8rem;
+				font-weight: 500;
+				margin-bottom: 2rem;
+			}
+
+			.reference-category {
+				margin-bottom: 3rem;
+			}
+
+			.reference-category h3 {
+				font-family: 'Cormorant Garamond', serif;
+				font-size: 2rem;
+				font-weight: 500;
+				margin-bottom: 1.5rem;
+				border-bottom: 1px solid #ddd;
+				padding-bottom: 0.75rem;
+			}
+
+			.reference-item {
+				margin-bottom: 2rem;
+			}
+
+			.reference-item p {
+				color: #555;
+				line-height: 1.85;
+			}
+
+			.reference-author {
+				margin-top: 0.5rem;
+				text-align: right;
+				font-style: italic;
+			}
+
+			.references-back {
+				display: inline-block;
+				margin-top: 1rem;
+				border: 1px solid #222;
+				padding: 0.8rem 1.5rem;
+				transition: 0.3s;
+			}
+
+			.references-back:hover {
+				background: #222;
+				color: #fff;
+			}
+
+			@media (max-width: 768px) {
+				#references h2 {
+					font-size: 2.2rem;
+				}
+			}
 		</style>
 	</head>
 	<body>
@@ -726,13 +720,10 @@ body:has(#references:target) > footer {
 				<a href="#biography">Biography</a>
 				<a href="#videos">Videos</a>
 				<a href="#events">Events</a>
-
-<a href="#catalogue">Catalogue</a>
-<a href="#blog">Blog</a>
-<a href="#references">References</a>
-<a href="#contact">Contact</a>
-				
-
+				<a href="#catalogue">Catalogue</a>
+				<a href="#blog">Blog</a>
+				<a href="#references">References</a>
+				<a href="#contact">Contact</a>
 				<!--- Consider making League Maker a feature of my personal website, so all the code is intergrated, so that you have to go through my website to get the link to open it? How do I do this? Get some help and assistance? --->
 				<a style="color: blue;" href="https://edtait.com/league-maker.html">League Maker</a>
 			</nav>
@@ -1410,14 +1401,6 @@ body:has(#references:target) > footer {
 							<p>Duration: circ. 4 minutes
 							<br>Premiere: Royal Academy of Music Creative Transcription Workshop, 2026
 							<br><a href="mailto:edwardtait06@outlook.com?subject=Edward%20Tait%20scores&body=Hello%2C%0ACould%20I%20please%20purchase%20the%20sheet%20music%20of%20An%20Culyek%20Hos%3F">Request score</a></p>
-						</div>
-					</li>
-					<li class="catalogue-item">
-						<b>Cascader: A Study into Pianism and Motivic Development</b> (2026)<br>
-						<button class="catalogue-fold-toggle" type="button" aria-expanded="false" aria-controls="cascader-info" onclick="toggleCatalogueFold(this)">More information, link...</button>
-						<div class="catalogue-fold-content" id="cascader-info">
-							<p>Duration: circ. 3 minutes<br>Research project, in collaboration with Peter May, and students of the Royal Academy of Music
-							<br><b><a href="EdwardTaitCascader01122026.pdf" target="_blank">Click here</a></b> to view publication.
 						</div>
 					</li>
 					<li class="catalogue-item">
@@ -2345,6 +2328,15 @@ body:has(#references:target) > footer {
 						</details>
 						<details class="blog-entry">
 							<summary class="blog-entry-summary">
+								<span class="blog-entry-date"><b><br>1st December 2026 — <i>Cascader</i></b></span>
+								<span class="blog-entry-hint"></span>
+							</summary>
+							<div class="blog-entry-content">
+								<p>I've been working on this for a while, and finally here it is. My research project <i>Cascader: A Study into Pianism and Motivic Development</i>, in collaboration with Peter May, and students of the Royal Academy of Music, is now accessible to view and read online, through <a href="EdwardTaitCascader01122026.pdf" target="_blank">this link</a>. All will be explained there, and I of course hope that this will not be my last project of this kind.</p>
+							</div>
+						</details>
+						<details class="blog-entry">
+							<summary class="blog-entry-summary">
 								<span class="blog-entry-date"><b><br>12th November 2026</b></span>
 								<span class="blog-entry-hint"></span>
 							</summary>
@@ -2754,69 +2746,48 @@ body:has(#references:target) > footer {
 			<p>Instagram: <a href="https://www.instagram.com/ta.ity06/" target="_blank">@ta.ity06</a></p>
 			<p>Facebook: <a href="https://www.facebook.com/profile.php?id=100094528156549" target="_blank">Edward Tait</a></p>
 		</section>
-
-
-
-<section id="references">
-    <h2>References</h2>
-
-    <div class="reference-category">
-        <h3>Composition References</h3>
-
-        <div class="reference-item">
-            <p>“A well-written piece, idiomatically conceived for both instruments, and both carefully and intelligently structured. Some of the material could possibly have been more striking if it were less rhapsodic and more tightly-focused, but the music is something that will surely appeal to cello/piano duos.”</p>
-            <p class="reference-author">— Huw Watkins</p>
-        </div>
-
-        <div class="reference-item">
-            <p>“It has been a great pleasure to help Ed with his composition for the last few years. He has developed a really proficient technique and has the makings of a first rate professional composer.</p>
-            <p>Whilst he has developed a distinctive voice and style, his flexibility allows him to adopt other styles where necessary so that he could be a serious “classical” composer but could also be equally adept in writing for film or television, and so more. This approach is also informed by his broader interests and knowledge of the other arts and humanities.”</p>
-            <p class="reference-author">— Jacques Cohen, former teacher</p>
-        </div>
-    </div>
-
-    <div class="reference-category">
-        <h3>Teaching References</h3>
-
-        <div class="reference-item">
-            <p>“From the moment we contacted Ed he was professional in setting up meaningful lessons with our 15 year old son who is studying GCSE Music. We took a course of 6 composition lessons and some were at our home and some in his fabulous family music room in Amersham. He guided our son through many aspects of the curriculum teaching and encouraging him to gain a level of confidence in this requirement for GCSE. The difference in our son’s ability was incredible and he is doing exceptionally well in school in this module. We can definitely recommend Ed.”</p>
-            <p class="reference-author">— Delyth Potts, parent of student</p>
-        </div>
-
-        <div class="reference-item">
-            <p>“Edward is a talented and inspiring teacher. When he started teaching me, I have grown into enjoying piano more and practising more than before. During a lesson, I sometimes made mistakes or played on the wrong fingerings, he always helped fix it and made sure I understood it before we moved on. He has introduced me to some challenging pieces that I really enjoy playing at the moment.”</p>
-            <p class="reference-author">— Amber, age 13 (Grade 7–8 Piano)</p>
-        </div>
-
-        <div class="reference-item">
-            <p>“I have been taught by Edward since the beginning of January this year. I have really improved my music, especially my sight-reading. Edward is a kind and patient teacher who explains and helps me understand Theory better.”</p>
-            <p class="reference-author">— Chester, age 9 (Grade 3–4 Piano, Grade 2 Theory)</p>
-        </div>
-    </div>
-
-    <div class="reference-category">
-        <h3>Web Development References</h3>
-
-        <div class="reference-item">
-            <p>“A brilliant job on my site! They handled everything from design to setup, and the final result was exactly what I needed. The process was extremely smooth, and I’m really happy with how it turned out.”</p>
-            <p class="reference-author">— Benji Lock, former client</p>
-        </div>
-
-        <div class="reference-item">
-            <p>“Thank you so much for your work on our Trio website. Your friendly advice and helpful suggestions during the process helped us make decisions about what we wanted our site to do and how we wanted it to look. The result is a website that is both functional and professional looking. Thanks again!”</p>
-            <p class="reference-author">— The Avalon Trio, former client</p>
-        </div>
-    </div>
-
-    <a href="#biography" class="references-back">Back to website</a>
-</section>
-
-
-
-
-
-
-		
+		<section id="references">
+			<h2>References</h2>
+			<div class="reference-category">
+				<h3>Composition References</h3>
+				<div class="reference-item">
+					<p>“A well-written piece, idiomatically conceived for both instruments, and both carefully and intelligently structured. Some of the material could possibly have been more striking if it were less rhapsodic and more tightly-focused, but the music is something that will surely appeal to cello/piano duos.”</p>
+					<p class="reference-author">— Huw Watkins</p>
+				</div>
+				<div class="reference-item">
+					<p>“It has been a great pleasure to help Ed with his composition for the last few years. He has developed a really proficient technique and has the makings of a first rate professional composer.</p>
+					<p>Whilst he has developed a distinctive voice and style, his flexibility allows him to adopt other styles where necessary so that he could be a serious “classical” composer but could also be equally adept in writing for film or television, and so more. This approach is also informed by his broader interests and knowledge of the other arts and humanities.”</p>
+					<p class="reference-author">— Jacques Cohen, former teacher</p>
+				</div>
+			</div>
+			<div class="reference-category">
+				<h3>Teaching References</h3>
+				<div class="reference-item">
+					<p>“From the moment we contacted Ed he was professional in setting up meaningful lessons with our 15 year old son who is studying GCSE Music. We took a course of 6 composition lessons and some were at our home and some in his fabulous family music room in Amersham. He guided our son through many aspects of the curriculum teaching and encouraging him to gain a level of confidence in this requirement for GCSE. The difference in our son’s ability was incredible and he is doing exceptionally well in school in this module. We can definitely recommend Ed.”</p>
+					<p class="reference-author">— Delyth Potts, parent of student</p>
+				</div>
+				<div class="reference-item">
+					<p>“Edward is a talented and inspiring teacher. When he started teaching me, I have grown into enjoying piano more and practising more than before. During a lesson, I sometimes made mistakes or played on the wrong fingerings, he always helped fix it and made sure I understood it before we moved on. He has introduced me to some challenging pieces that I really enjoy playing at the moment.”</p>
+					<p class="reference-author">— Amber, age 13 (Grade 7–8 Piano)</p>
+				</div>
+				<div class="reference-item">
+					<p>“I have been taught by Edward since the beginning of January this year. I have really improved my music, especially my sight-reading. Edward is a kind and patient teacher who explains and helps me understand Theory better.”</p>
+					<p class="reference-author">— Chester, age 9 (Grade 3–4 Piano, Grade 2 Theory)</p>
+				</div>
+			</div>
+			<div class="reference-category">
+				<h3>Web Development References</h3>
+				<div class="reference-item">
+					<p>“A brilliant job on my site! They handled everything from design to setup, and the final result was exactly what I needed. The process was extremely smooth, and I’m really happy with how it turned out.”</p>
+					<p class="reference-author">— Benji Lock, former client</p>
+				</div>
+				<div class="reference-item">
+					<p>“Thank you so much for your work on our Trio website. Your friendly advice and helpful suggestions during the process helped us make decisions about what we wanted our site to do and how we wanted it to look. The result is a website that is both functional and professional looking. Thanks again!”</p>
+					<p class="reference-author">— The Avalon Trio, former client</p>
+				</div>
+			</div>
+			<a href="#biography" class="references-back">Back to website</a>
+		</section>
 		<footer>© 2026 Edward Tait. All rights reserved.<br>A Website by <a class="footer-link" style="color: #222;" href="https://edtait.com">Edward Tait</a></footer>
 		<script>
 			const hamburger = document.getElementById('hamburger');
@@ -2840,9 +2811,7 @@ body:has(#references:target) > footer {
 				const content = document.getElementById(button.getAttribute('aria-controls'));
 				const expanded = button.getAttribute('aria-expanded') === 'true';
 				button.setAttribute('aria-expanded', String(!expanded));
-
 				if (expanded) {
-					// Start closing from the actual rendered height.
 					content.style.maxHeight = content.scrollHeight + 'px';
 					requestAnimationFrame(() => {
 						content.classList.remove('is-open');
@@ -2851,8 +2820,6 @@ body:has(#references:target) > footer {
 				} else {
 					content.classList.add('is-open');
 					content.style.maxHeight = content.scrollHeight + 'px';
-					// Remove the temporary height cap after the animation so content
-					// can never be clipped if it reflows or the window is resized.
 					const finishOpening = (event) => {
 						if (event.propertyName !== 'max-height' || button.getAttribute('aria-expanded') !== 'true') return;
 						content.style.maxHeight = 'none';
